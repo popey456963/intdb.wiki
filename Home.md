@@ -1,0 +1,1 @@
+Welcome to the Pretty OEIS wiki page, it's pretty empty around here at the moment.
